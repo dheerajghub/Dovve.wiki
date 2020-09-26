@@ -12,7 +12,7 @@ This application is working on Twitter API so you can't able to run this app unt
 
 As you can see in the above image just follow this path `URL types -> item0 -> URL Schemes -> item0` now change the value of item0 to `twitterkit-YOUR_CONSUMER_KEY`
 
-3. Now final step you need to set `callback-URL` in your developer portal. Just go to your project in the portal you will find `Authentication setting` there and change your `CALLBACK-URLS` to `twitterkit-YOUR_CONSUMER_KEY://` don't forget to add `://`at the last.
+3. Now final step you need to set `callback-URL` in your developer portal. Just go to your project in the portal you will find `Authentication setting` there and change your `CALLBACK-URLS` to `twitterkit-YOUR_CONSUMER_KEY://` don't forget to add `://`at the last. And in `Website URL` just add `https://developer.twitter.com/en/apps/create`.
 
 ![Loading!](https://imgur.com/9rSN7cu.png)
 
