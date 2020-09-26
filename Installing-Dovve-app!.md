@@ -4,7 +4,7 @@ This application is working on Twitter API so you can't able to run this app unt
 ![Loading!](https://imgur.com/Xumy24v.png)
 
 ## Steps you need to follow.
-1. You need to make some changes to the code! Find a file named `Constants.swift` , `path: Dovve->Utils->Constants.swift` change your `CONSUMER_KEY` and `CONSUMER_SECRET` with your keys! (You will find those keys in your Twitter developer portal).
+1. You need to make some changes to the code! Find a file named `Constants.swift` , `path: Dovve->Utils->Constants.swift` change `CONSUMER_KEY` and `CONSUMER_SECRET` with your keys! (You will find those keys in your Twitter developer portal).
 
 2. Now you need to change your `consumer_key` in the `info.plist` file as well, `path: Dovve->SupportingFiles->info.plist`
 
